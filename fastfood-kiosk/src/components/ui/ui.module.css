@@ -1,0 +1,204 @@
+/* Button */
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2);
+  min-height: var(--touch-min);
+  padding: 0 var(--space-5);
+  border-radius: var(--radius-md);
+  font: var(--text-label);
+  transition: background var(--dur-fast), transform 100ms;
+}
+.button:active:not(:disabled) {
+  transform: scale(0.97);
+}
+.button:disabled {
+  opacity: 0.4;
+}
+.primary {
+  min-height: var(--button-primary-h);
+  padding: 0 var(--space-6);
+  background: var(--color-primary);
+  color: var(--color-on-primary);
+  font: 700 22px/26px var(--font-display);
+}
+.primary:active:not(:disabled) {
+  background: var(--color-primary-strong);
+}
+.secondary {
+  background: var(--color-surface);
+  border: 2px solid var(--color-border);
+}
+.ghost {
+  color: var(--color-ink);
+}
+.ghost:active:not(:disabled) {
+  background: var(--color-surface-alt);
+}
+.dark {
+  background: var(--color-ink);
+  color: var(--color-on-primary);
+}
+.danger {
+  background: var(--color-danger);
+  color: var(--color-on-primary);
+  font-weight: 700;
+}
+
+/* IconButton */
+.iconButton {
+  display: inline-grid;
+  place-items: center;
+  width: var(--touch-min);
+  height: var(--touch-min);
+  border-radius: var(--radius-full);
+  background: var(--color-surface-alt);
+  color: var(--color-ink);
+  transition: transform 100ms;
+}
+.iconButton:active:not(:disabled) {
+  transform: scale(0.92);
+}
+.iconButton:disabled {
+  opacity: 0.4;
+}
+.iconPrimary {
+  background: var(--color-primary);
+  color: var(--color-on-primary);
+}
+
+/* QuantityStepper */
+.stepper {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-3);
+  padding: var(--space-1);
+  border-radius: var(--radius-full);
+  background: var(--color-surface-alt);
+}
+.stepper .iconButton {
+  background: var(--color-surface);
+}
+.stepperValue {
+  min-width: 32px;
+  text-align: center;
+  font: var(--text-h3);
+  font-variant-numeric: tabular-nums;
+}
+.trash {
+  color: var(--color-danger);
+}
+
+/* Price */
+.price {
+  font: var(--text-h3);
+  font-variant-numeric: tabular-nums;
+  color: var(--color-primary-strong);
+}
+
+/* Badge */
+.badge {
+  display: inline-block;
+  padding: var(--space-1) var(--space-3);
+  border-radius: var(--radius-sm);
+  font: var(--text-label);
+  background: var(--color-accent);
+  color: var(--color-ink);
+}
+.badgePrimary {
+  background: var(--color-primary);
+  color: var(--color-on-primary);
+}
+.badgeSuccess {
+  background: var(--color-success);
+  color: var(--color-on-primary);
+}
+
+/* ChoiceCard */
+.choice {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2);
+  min-height: 140px;
+  padding: var(--space-5);
+  border-radius: var(--radius-md);
+  border: 2px solid var(--color-border);
+  background: var(--color-surface);
+  text-align: center;
+}
+.choiceSelected {
+  border-color: var(--color-primary);
+  box-shadow: 0 0 0 3px var(--color-primary);
+}
+.choiceTitle {
+  font: var(--text-h3);
+}
+.choiceSubtitle {
+  font: var(--text-small);
+  color: var(--color-ink-muted);
+}
+
+/* Modal */
+.backdrop {
+  position: absolute;
+  inset: 0;
+  z-index: 100;
+  display: grid;
+  place-items: center;
+  background: var(--color-backdrop);
+}
+.panel {
+  position: relative;
+  max-width: 1200px;
+  max-height: 820px;
+  overflow: auto;
+  padding: var(--space-6);
+  border-radius: var(--radius-lg);
+  background: var(--color-surface);
+  box-shadow: var(--shadow-modal);
+}
+
+/* ConfirmDialog */
+.dialog {
+  width: 520px;
+  text-align: center;
+}
+.dialogTitle {
+  font: var(--text-h2);
+  margin-bottom: var(--space-3);
+}
+.dialogMessage {
+  color: var(--color-ink-muted);
+  margin-bottom: var(--space-6);
+}
+.dialogActions {
+  display: flex;
+  gap: var(--space-3);
+}
+.dialogActions > * {
+  flex: 1;
+}
+
+/* Logo */
+.wordmark {
+  font: var(--text-h2);
+  color: var(--color-primary-strong);
+}
+
+/* ImageWithFallback */
+.image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.imageFallback {
+  display: grid;
+  place-items: center;
+  width: 100%;
+  height: 100%;
+  background: var(--color-surface-alt);
+  color: var(--color-ink-muted);
+}

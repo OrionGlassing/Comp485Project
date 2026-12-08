@@ -1,0 +1,335 @@
+/* CategoryRail */
+.rail {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: var(--space-4);
+  overflow-y: auto;
+  background: var(--color-surface-alt);
+}
+.railHighlight {
+  position: absolute;
+  top: var(--space-4);
+  left: var(--space-4);
+  right: var(--space-4);
+  height: 80px;
+  border-radius: var(--radius-md);
+  background: var(--color-primary);
+}
+.tab {
+  position: relative; /* sits above the highlight */
+  flex-shrink: 0;
+  height: 80px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-1);
+  border-radius: var(--radius-md);
+  font: var(--text-label);
+  color: var(--color-ink);
+  transition: color var(--dur-fast);
+}
+.tabActive {
+  color: var(--color-on-primary);
+  font-weight: 700;
+}
+
+/* MenuGrid */
+.gridArea {
+  overflow-y: auto;
+  padding: var(--space-6);
+  padding-bottom: 120px; /* last row can scroll clear of the toolbar */
+}
+.gridTitle {
+  font: var(--text-h1);
+  margin-bottom: var(--space-5);
+}
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 264px);
+  gap: var(--space-5);
+}
+
+/* MenuCard */
+.card {
+  position: relative;
+  border-radius: var(--radius-md);
+  background: var(--color-surface);
+  box-shadow: var(--shadow-card);
+}
+.cardBody {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  height: 100%;
+  text-align: left;
+  border-radius: var(--radius-md);
+  overflow: hidden;
+}
+.cardImage {
+  position: relative;
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  overflow: hidden; /* stops tall photos stretching the box */
+}
+.cardBadge {
+  position: absolute;
+  top: var(--space-3);
+  left: var(--space-3);
+}
+.cardText {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  padding: var(--space-4);
+}
+.cardName {
+  font: var(--text-h3);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.cardDesc {
+  font: var(--text-small);
+  color: var(--color-ink-muted);
+  height: 40px; /* always two lines so cards line up */
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+.cardPriceRow {
+  display: flex;
+  align-items: center;
+  height: var(--touch-min); /* same height as the + button beside it */
+}
+.cardAdd {
+  position: absolute;
+  right: var(--space-4);
+  bottom: var(--space-4);
+  transition: background var(--dur-fast), transform 100ms;
+}
+.cardAdded {
+  background: var(--color-success);
+}
+
+/* ItemDetailModal */
+.detail {
+  width: 880px;
+  height: 680px;
+}
+.detailLayout {
+  display: grid;
+  grid-template-columns: 360px 1fr;
+  gap: var(--space-6);
+  height: 100%;
+}
+.detailInfo {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+.detailImage {
+  aspect-ratio: 4 / 3;
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  margin-bottom: var(--space-2);
+}
+.detailName {
+  font: var(--text-h2);
+}
+.detailCalories {
+  font: var(--text-small);
+  color: var(--color-ink-muted);
+}
+.detailOptions {
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+}
+.detailHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: var(--space-3);
+}
+.detailHeading {
+  font: var(--text-h3);
+}
+.detailGroups {
+  flex: 1;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-5);
+}
+.detailFooter {
+  padding-top: var(--space-4);
+  border-top: 1px solid var(--color-border);
+}
+.detailActions {
+  display: flex;
+  align-items: center;
+  gap: var(--space-4);
+}
+.detailAdd {
+  flex: 1;
+  padding: 0 var(--space-4);
+  white-space: nowrap;
+}
+
+/* OptionGroup */
+.group {
+  border: none;
+}
+.groupLabel {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  margin-bottom: var(--space-3);
+  font: var(--text-label);
+}
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-3);
+}
+.chip {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  min-height: var(--touch-min);
+  padding: 0 var(--space-4);
+  border: 2px solid var(--color-border);
+  border-radius: var(--radius-md);
+  background: var(--color-surface);
+  font: var(--text-body);
+}
+.chipOn {
+  border-color: var(--color-primary);
+  background: var(--color-surface-alt);
+  font-weight: 600;
+}
+.chipPrice {
+  font: var(--text-small);
+  color: var(--color-ink-muted);
+}
+.checkbox {
+  display: grid;
+  place-items: center;
+  width: 22px;
+  height: 22px;
+  border: 2px solid var(--color-border);
+  border-radius: 6px;
+}
+.chipOn .checkbox {
+  border-color: var(--color-primary);
+  background: var(--color-primary);
+  color: var(--color-on-primary);
+}
+
+/* MenuToolbar: floats at the bottom centre of the item grid */
+.toolbar {
+  position: absolute;
+  left: 168px;
+  right: 360px;
+  bottom: var(--space-5);
+  z-index: 10;
+  display: flex;
+  justify-content: center;
+  gap: var(--space-3);
+  pointer-events: none;
+}
+.toolbar > * {
+  pointer-events: auto;
+}
+.search {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  width: 460px;
+  height: 64px;
+  padding: 0 var(--space-5);
+  border-radius: var(--radius-full);
+  border: 1px solid var(--color-border);
+  background: var(--color-surface);
+  box-shadow: var(--shadow-modal);
+  font: var(--text-body);
+  color: var(--color-ink-muted);
+}
+.langWrap {
+  position: relative;
+}
+.langButton {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: 64px;
+  height: 64px;
+  border-radius: var(--radius-full);
+  overflow: hidden;
+  background: var(--color-ink);
+  color: var(--color-on-primary);
+  box-shadow: var(--shadow-modal);
+}
+.langButton::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(115deg, transparent 30%, rgb(255 255 255 / 0.85) 50%, transparent 70%);
+  translate: -100% 0;
+  animation: shimmer 3s ease-in-out infinite;
+}
+@keyframes shimmer {
+  0% { translate: -100% 0; }
+  35%, 100% { translate: 100% 0; }
+}
+.langDismiss {
+  position: fixed;
+  inset: 0;
+}
+.langMenu {
+  position: absolute;
+  bottom: calc(100% + var(--space-4));
+  left: 0;
+  width: 260px;
+  padding: var(--space-2);
+  border-radius: var(--radius-lg);
+  background: var(--color-surface);
+  box-shadow: var(--shadow-modal);
+  transform-origin: 32px 100%;
+}
+.langMenu::after { /* speech-bubble tail pointing at the button */
+  content: '';
+  position: absolute;
+  bottom: -8px;
+  left: 24px;
+  width: 16px;
+  height: 16px;
+  rotate: 45deg;
+  background: var(--color-surface);
+}
+.langList {
+  display: flex;
+  flex-direction: column;
+  max-height: 340px;
+  overflow-y: auto;
+}
+.langOption {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: var(--touch-min);
+  padding: 0 var(--space-4);
+  border-radius: var(--radius-md);
+  font: var(--text-body);
+  text-align: left;
+}
+.langOptionActive {
+  background: var(--color-surface-alt);
+  color: var(--color-primary-strong);
+  font-weight: 700;
+}

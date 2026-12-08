@@ -1,0 +1,107 @@
+.screen {
+  position: relative;
+  height: 100%;
+  display: grid;
+  place-items: center;
+}
+.logo {
+  position: absolute;
+  top: var(--space-6);
+  left: var(--space-6);
+}
+
+.content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-4);
+  text-align: center;
+}
+
+/* Check mark */
+.check {
+  width: 120px;
+  height: 120px;
+  margin-bottom: var(--space-2);
+}
+.checkCircle {
+  fill: var(--color-success);
+}
+.checkMark {
+  fill: none;
+  stroke: var(--color-on-primary);
+  stroke-width: 10;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.thanks {
+  font: var(--text-h1);
+}
+.orderNumber {
+  font: var(--text-display);
+  color: var(--color-primary-strong);
+}
+
+.details {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  min-width: 560px;
+  margin-top: var(--space-3);
+  padding: var(--space-5) var(--space-6);
+  border-radius: var(--radius-lg);
+  background: var(--color-surface);
+  box-shadow: var(--shadow-card);
+}
+.detailMain {
+  font: var(--text-h3);
+}
+.detailMuted {
+  color: var(--color-ink-muted);
+  font-variant-numeric: tabular-nums;
+}
+
+/* Start new order + countdown ring */
+.exit {
+  display: flex;
+  align-items: center;
+  gap: var(--space-5);
+  margin-top: var(--space-5);
+}
+.ring {
+  position: relative;
+  width: 72px;
+  height: 72px;
+}
+.ring svg {
+  width: 100%;
+  height: 100%;
+  transform: rotate(-90deg); /* start the ring at 12 o'clock */
+}
+.ringTrack {
+  fill: none;
+  stroke: var(--color-surface-alt);
+  stroke-width: 6;
+}
+.ringProgress {
+  fill: none;
+  stroke: var(--color-primary);
+  stroke-width: 6;
+  stroke-linecap: round;
+  stroke-dashoffset: 0;
+  animation: ring-empty linear forwards;
+}
+@keyframes ring-empty {
+  to {
+    stroke-dashoffset: 213.6; /* circumference of r=34 */
+  }
+}
+.ringNumber {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  font: var(--text-h3);
+  font-variant-numeric: tabular-nums;
+}

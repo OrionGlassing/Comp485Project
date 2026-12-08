@@ -1,0 +1,68 @@
+.screen {
+  position: relative;
+  display: block;
+  width: 100%;
+  height: 100%;
+  text-align: left;
+  background: var(--color-bg);
+}
+.screen:focus-visible {
+  outline: none;
+}
+
+.logo {
+  position: absolute;
+  top: var(--space-7);
+  left: var(--space-8);
+}
+
+.text {
+  position: absolute;
+  top: 280px;
+  left: var(--space-8);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-5);
+}
+.headline {
+  font: var(--text-display);
+}
+.sub {
+  font: var(--text-h3);
+  font-weight: 500;
+  color: var(--color-ink-muted);
+}
+
+/* Sand circle sits behind a cut-out hero image; also the fallback while it is missing */
+.hero {
+  position: absolute;
+  top: 120px;
+  right: 80px;
+  width: 600px;
+  height: 600px;
+}
+.heroCircle,
+.heroSlide {
+  position: absolute;
+  inset: 0;
+}
+.heroCircle {
+  border-radius: var(--radius-full);
+  background: var(--color-surface-alt);
+}
+.heroImage {
+  object-fit: contain;
+}
+
+.pill {
+  position: absolute;
+  bottom: var(--space-7);
+  left: 50%;
+  translate: -50% 0;
+  padding: var(--space-5) var(--space-7);
+  border-radius: var(--radius-full);
+  background: var(--color-primary);
+  color: var(--color-on-primary);
+  font: 700 28px/32px var(--font-display);
+  box-shadow: var(--shadow-modal);
+}

@@ -1,0 +1,52 @@
+:root {
+  --color-bg: #fff8ef;
+  --color-surface: #ffffff;
+  --color-surface-alt: #f6eadb;
+  --color-border: #eadbc8;
+  --color-ink: #2b1a12;
+  --color-ink-muted: #7a6355;
+  --color-primary: #d9480f;
+  --color-primary-strong: #b23a0b;
+  --color-on-primary: #ffffff;
+  --color-accent: #ffb703;
+  --color-success: #2f9e44;
+  --color-danger: #c92a2a;
+  --color-letterbox: #1a110c;
+  --color-backdrop: rgb(43 26 18 / 0.5);
+
+  --font-display: 'Bricolage Grotesque Variable', system-ui, sans-serif;
+  --font-body: 'Outfit Variable', system-ui, sans-serif;
+
+  /* use as: font: var(--text-h1) */
+  --text-display: 800 72px/76px var(--font-display);
+  --text-h1: 800 40px/44px var(--font-display);
+  --text-h2: 700 28px/32px var(--font-display);
+  --text-h3: 700 22px/26px var(--font-display);
+  --text-body: 400 18px/26px var(--font-body);
+  --text-label: 600 16px/20px var(--font-body);
+  --text-small: 400 15px/20px var(--font-body);
+
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+  --space-7: 48px;
+  --space-8: 64px;
+
+  --radius-sm: 8px;
+  --radius-md: 16px;
+  --radius-lg: 24px;
+  --radius-full: 999px;
+
+  --shadow-card: 0 2px 8px rgb(90 50 20 / 0.08), 0 1px 2px rgb(90 50 20 / 0.06);
+  --shadow-modal: 0 24px 64px rgb(60 30 10 / 0.25);
+
+  --touch-min: 56px;
+  --button-primary-h: 72px;
+
+  --dur-fast: 150ms;
+  --dur-base: 250ms;
+  --dur-slow: 400ms;
+}

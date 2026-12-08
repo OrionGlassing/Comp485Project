@@ -1,0 +1,22 @@
+/* PaymentProcessing */
+.processing {
+  width: 520px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-5);
+  padding: var(--space-7) var(--space-6);
+  text-align: center;
+}
+.processingIcon {
+  display: grid;
+  place-items: center;
+  width: 128px;
+  height: 128px;
+  border-radius: var(--radius-full);
+  background: var(--color-surface-alt);
+  color: var(--color-primary);
+}
+.processingText {
+  font: var(--text-h2);
+}

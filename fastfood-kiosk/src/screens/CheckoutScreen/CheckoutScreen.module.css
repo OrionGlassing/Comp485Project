@@ -1,0 +1,77 @@
+.screen {
+  height: 100%;
+  display: grid;
+  grid-template-rows: 80px minmax(0, 1fr);
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 var(--space-6);
+  background: var(--color-surface);
+  border-bottom: 1px solid var(--color-border);
+}
+
+.body {
+  display: grid;
+  grid-template-columns: 3fr 2fr;
+  gap: var(--space-6);
+  padding: var(--space-6);
+  min-height: 0;
+}
+
+.sectionTitle {
+  font: var(--text-h2);
+  margin-bottom: var(--space-4);
+}
+
+/* Left: order review */
+.review {
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+  padding: var(--space-5);
+  border-radius: var(--radius-lg);
+  background: var(--color-surface);
+  box-shadow: var(--shadow-card);
+}
+.lines {
+  flex: 1;
+  overflow-y: auto;
+  list-style: none;
+}
+.reviewTotals {
+  padding-top: var(--space-4);
+  border-top: 1px solid var(--color-border);
+}
+
+/* Right: order type and payment */
+.choices {
+  display: flex;
+  flex-direction: column;
+}
+.orderTypes {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--space-4);
+  margin-bottom: var(--space-6);
+}
+.payments {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--space-4);
+}
+.actions {
+  margin-top: auto;
+  display: flex;
+  gap: var(--space-4);
+}
+.cancel {
+  flex: 1;
+  min-height: var(--button-primary-h); /* same height as Pay */
+  color: var(--color-ink-muted);
+}
+.pay {
+  flex: 2;
+}
